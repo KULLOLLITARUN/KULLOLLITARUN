@@ -12,14 +12,23 @@ AI Engineer at Quintesys with a full-stack foundation in Django, React and Node.
 
 <table>
   <tr>
-    <td width="50%"><a href="https://github.com/KULLOLLITARUN/Archiva"><img src="card-archiva.svg" alt="Archiva: self-healing agentic RAG over your own documents" width="100%"></a></td>
-    <td width="50%"><a href="https://github.com/KULLOLLITARUN/Power-BI-Report-Quality-Performance-Scanner"><img src="card-pbip-sentinel.svg" alt="PBIP Sentinel: static analysis and CI quality gate for Power BI projects" width="100%"></a></td>
+    <td width="50%"><a href="https://github.com/KULLOLLITARUN/Archiva"><img src="card-archiva.svg" alt="Archiva: self-healing agentic RAG over your own documents" width="100%"></a><br><sub><b>Archiva</b> · repo <a href="https://github.com/KULLOLLITARUN/Archiva">Archiva</a></sub></td>
+    <td width="50%"><a href="https://github.com/KULLOLLITARUN/Power-BI-Report-Quality-Performance-Scanner"><img src="card-pbip-sentinel.svg" alt="PBIP Sentinel: static analysis and CI quality gate for Power BI projects" width="100%"></a><br><sub><b>PBIP Sentinel</b> · repo <a href="https://github.com/KULLOLLITARUN/Power-BI-Report-Quality-Performance-Scanner">Power-BI-Report-Quality-Performance-Scanner</a></sub></td>
   </tr>
   <tr>
-    <td width="50%"><a href="https://github.com/KULLOLLITARUN/Agentic-Web-Scraper"><img src="card-markpull.svg" alt="Markpull: plain-English web extraction, with every record marked on the page" width="100%"></a></td>
-    <td width="50%"><a href="https://github.com/KULLOLLITARUN/ai-impact"><img src="card-ai-impact.svg" alt="AI Impact: change-impact and test-gap analysis for Python" width="100%"></a></td>
+    <td width="50%"><a href="https://github.com/KULLOLLITARUN/Agentic-Web-Scraper"><img src="card-markpull.svg" alt="Markpull: plain-English web extraction, with every record marked on the page" width="100%"></a><br><sub><b>Markpull</b> · repo <a href="https://github.com/KULLOLLITARUN/Agentic-Web-Scraper">Agentic-Web-Scraper</a></sub></td>
+    <td width="50%"><a href="https://github.com/KULLOLLITARUN/ai-impact"><img src="card-ai-impact.svg" alt="AI Impact: change-impact and test-gap analysis for Python" width="100%"></a><br><sub><b>AI Impact</b> · repo <a href="https://github.com/KULLOLLITARUN/ai-impact">ai-impact</a></sub></td>
   </tr>
 </table>
+
+## Recent activity
+
+<!-- ACTIVITY:START -->
+- `2026-12-13` [Power-BI-Report-Quality-Performance-Scanner](https://github.com/KULLOLLITARUN/Power-BI-Report-Quality-Performance-Scanner/commit/b96d34b59c619278434598cbea81d5a12d78fffd): feat(rules): add unused inactive relationship, SUMMARIZE and HASONEVA…
+- `2026-12-12` [aegisscan](https://github.com/KULLOLLITARUN/aegisscan/commit/44f518bfe492620db60179a8df24c98b304baf06): SARIF: put the finding fingerprint in partialFingerprints
+- `2026-12-04` [tarun-kullolli-portfolio](https://github.com/KULLOLLITARUN/tarun-kullolli-portfolio/commit/76bf3eb74d389decf416579da7adc67a8cca945d): Tell Dependabot to skip ESLint major updates
+- `2026-11-20` [Agentic-Web-Scraper](https://github.com/KULLOLLITARUN/Agentic-Web-Scraper/commit/4aaae29dc130ce5a0a7af576fe4bf9f734a66a4c): chore: refresh repo metadata
+<!-- ACTIVITY:END -->
 
 ## What I work with
 
