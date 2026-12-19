@@ -17,7 +17,7 @@ AI Engineer at Quintesys with a full-stack foundation in Django, React and Node.
   </tr>
   <tr>
     <td width="50%"><a href="https://github.com/KULLOLLITARUN/Agentic-Web-Scraper"><img src="card-markpull.svg" alt="Markpull: plain-English web extraction, with every record marked on the page" width="100%"></a><br><sub><b>Markpull</b> · repo <a href="https://github.com/KULLOLLITARUN/Agentic-Web-Scraper">Agentic-Web-Scraper</a></sub></td>
-    <td width="50%"><a href="https://github.com/KULLOLLITARUN/ai-impact"><img src="card-ai-impact.svg" alt="AI Impact: change-impact and test-gap analysis for Python" width="100%"></a><br><sub><b>AI Impact</b> · repo <a href="https://github.com/KULLOLLITARUN/ai-impact">ai-impact</a></sub></td>
+    <td width="50%"><a href="https://github.com/KULLOLLITARUN/aegisscan"><img src="card-aegisscan.svg" alt="AegisScan: workspace security and optimization scanner with optional LLM review and fix patches" width="100%"></a><br><sub><b>AegisScan</b> · repo <a href="https://github.com/KULLOLLITARUN/aegisscan">aegisscan</a></sub></td>
   </tr>
 </table>
 
