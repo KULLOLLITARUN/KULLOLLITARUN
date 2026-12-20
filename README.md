@@ -24,10 +24,10 @@ AI Engineer at Quintesys with a full-stack foundation in Django, React and Node.
 ## Recent activity
 
 <!-- ACTIVITY:START -->
+- `2026-12-19` [Agentic-Web-Scraper](https://github.com/KULLOLLITARUN/Agentic-Web-Scraper/commit/aed916254abfbe110033b7f6c1672a4c7c7e4ee7): Learned selectors, read modes, retry and empty-record fixes, launcher fixes
 - `2026-12-13` [Power-BI-Report-Quality-Performance-Scanner](https://github.com/KULLOLLITARUN/Power-BI-Report-Quality-Performance-Scanner/commit/b96d34b59c619278434598cbea81d5a12d78fffd): feat(rules): add unused inactive relationship, SUMMARIZE and HASONEVA…
 - `2026-12-12` [aegisscan](https://github.com/KULLOLLITARUN/aegisscan/commit/44f518bfe492620db60179a8df24c98b304baf06): SARIF: put the finding fingerprint in partialFingerprints
 - `2026-12-04` [tarun-kullolli-portfolio](https://github.com/KULLOLLITARUN/tarun-kullolli-portfolio/commit/76bf3eb74d389decf416579da7adc67a8cca945d): Tell Dependabot to skip ESLint major updates
-- `2026-11-20` [Agentic-Web-Scraper](https://github.com/KULLOLLITARUN/Agentic-Web-Scraper/commit/4aaae29dc130ce5a0a7af576fe4bf9f734a66a4c): chore: refresh repo metadata
 <!-- ACTIVITY:END -->
 
 ## What I work with
