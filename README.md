@@ -24,7 +24,7 @@ AI Engineer at Quintesys with a full-stack foundation in Django, React and Node.
 ## Recent activity
 
 <!-- ACTIVITY:START -->
-- `2026-12-20` [Agentic-Web-Scraper](https://github.com/KULLOLLITARUN/Agentic-Web-Scraper/commit/73e578145ec4bd8bc646b4eb2a10f992a1d6062c): feat: limit visitors on a public server
+- `2026-12-20` [Agentic-Web-Scraper](https://github.com/KULLOLLITARUN/Agentic-Web-Scraper/commit/677b262ee495f59830bc22c6908eb80b376ea613): fix: show the key tip when a visitor's key is rejected
 - `2026-12-19` [tarun-kullolli-portfolio](https://github.com/KULLOLLITARUN/tarun-kullolli-portfolio/commit/948238d4ec6907c047afe9e467b24a55127fc2d2): Open case studies at /work/<slug> instead of #project/<slug>
 - `2026-12-13` [Power-BI-Report-Quality-Performance-Scanner](https://github.com/KULLOLLITARUN/Power-BI-Report-Quality-Performance-Scanner/commit/b96d34b59c619278434598cbea81d5a12d78fffd): feat(rules): add unused inactive relationship, SUMMARIZE and HASONEVA…
 - `2026-12-12` [aegisscan](https://github.com/KULLOLLITARUN/aegisscan/commit/44f518bfe492620db60179a8df24c98b304baf06): SARIF: put the finding fingerprint in partialFingerprints
