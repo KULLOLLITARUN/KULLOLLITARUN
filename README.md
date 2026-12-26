@@ -24,7 +24,7 @@ AI Engineer at Quintesys with a full-stack foundation in Django, React and Node.
 ## Recent activity
 
 <!-- ACTIVITY:START -->
-- `2026-12-25` [aegisscan](https://github.com/KULLOLLITARUN/aegisscan/commit/4630176364e75b6426e0040ad5641858b4e9689c): PHP taint: fix the isset miss, cut false alarms, name every source line
+- `2026-12-26` [aegisscan](https://github.com/KULLOLLITARUN/aegisscan/commit/9e14aec34f260562b9f9ad3e74774d3dd7d0d144): Bump github/codeql-action/upload-sarif from 4.39.5 to 4.39.7
 - `2026-12-20` [Agentic-Web-Scraper](https://github.com/KULLOLLITARUN/Agentic-Web-Scraper/commit/677b262ee495f59830bc22c6908eb80b376ea613): fix: show the key tip when a visitor's key is rejected
 - `2026-12-19` [tarun-kullolli-portfolio](https://github.com/KULLOLLITARUN/tarun-kullolli-portfolio/commit/948238d4ec6907c047afe9e467b24a55127fc2d2): Open case studies at /work/<slug> instead of #project/<slug>
 - `2026-12-13` [Power-BI-Report-Quality-Performance-Scanner](https://github.com/KULLOLLITARUN/Power-BI-Report-Quality-Performance-Scanner/commit/b96d34b59c619278434598cbea81d5a12d78fffd): feat(rules): add unused inactive relationship, SUMMARIZE and HASONEVA…
