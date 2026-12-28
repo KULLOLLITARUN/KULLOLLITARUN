@@ -24,8 +24,8 @@ AI Engineer at Quintesys with a full-stack foundation in Django, React and Node.
 ## Recent activity
 
 <!-- ACTIVITY:START -->
-- `2026-12-26` [aegisscan](https://github.com/KULLOLLITARUN/aegisscan/commit/9724e8fbfdcc409667ad9035047f5ababa8b4b4d): Suppressions: optional review_by date, and notes on entries that need attention
-- `2026-12-26` [Agentic-Web-Scraper](https://github.com/KULLOLLITARUN/Agentic-Web-Scraper/commit/9935407178a9f3ec62995a0fd0ac22c6066245b4): New look, live results, safer exports and upgraded packages
+- `2026-12-27` [aegisscan](https://github.com/KULLOLLITARUN/aegisscan/commit/6d9a1da547a65c0afcd5f8235349748ec6126096): README: explain the scan modes, the flow and fix prompts
+- `2026-12-27` [Agentic-Web-Scraper](https://github.com/KULLOLLITARUN/Agentic-Web-Scraper/commit/73c4cd7b01565a790f2235d9c9a7579d108d0b73): feat: continue a run that stopped early
 - `2026-12-19` [tarun-kullolli-portfolio](https://github.com/KULLOLLITARUN/tarun-kullolli-portfolio/commit/948238d4ec6907c047afe9e467b24a55127fc2d2): Open case studies at /work/<slug> instead of #project/<slug>
 - `2026-12-13` [Power-BI-Report-Quality-Performance-Scanner](https://github.com/KULLOLLITARUN/Power-BI-Report-Quality-Performance-Scanner/commit/b96d34b59c619278434598cbea81d5a12d78fffd): feat(rules): add unused inactive relationship, SUMMARIZE and HASONEVA…
 <!-- ACTIVITY:END -->
